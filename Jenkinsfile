@@ -31,7 +31,7 @@ pipeline {
                 findstr /i "<html" index.html
                 if errorlevel 1 exit /b 1
 
-                findstr /i "bookingForm" index.html
+                findstr /i "wrongForm" index.html
                 if errorlevel 1 exit /b 1
 
                 findstr /i "addEventListener" script.js
